@@ -1,0 +1,81 @@
+/* ==========================================================================
+   Apex FM 2D — UI Pack Adapter: 05 Tactical Broadcast
+   Sharp slate broadcast chrome, pitch emerald & championship gold accents.
+   ========================================================================== */
+
+:root {
+  --bg-outer: #05070a;
+  --bg-app: var(--ui-bg);
+  --bg-card: var(--ui-surface);
+  --bg-card-elev: var(--ui-surface-alt);
+  --bg-input: var(--ui-surface-sunken);
+  --border-subtle: var(--ui-border);
+  --border-strong: rgba(16, 185, 129, 0.52);
+  --text-primary: var(--ui-text);
+  --text-secondary: var(--ui-text-muted);
+  --text-muted: var(--ui-text-dim);
+  --accent: var(--ui-primary);
+  --accent-bright: var(--ui-primary-hover);
+  --emerald: var(--ui-primary);
+  --emerald-bright: var(--ui-primary-hover);
+  --amber: var(--ui-secondary);
+  --danger: var(--ui-danger);
+  --radius-lg: 5px;
+  --radius-md: 4px;
+  --radius-sm: 3px;
+}
+
+.top-bar {
+  background: linear-gradient(90deg, #0d1917 0%, #121822 100%);
+  border-bottom: 2px solid var(--ui-primary);
+  border-left: 4px solid var(--ui-primary);
+}
+
+.top-club-name,
+.score-digits,
+.score-team-name {
+  font-family: var(--ui-font-display);
+  letter-spacing: 0.04em;
+}
+
+.scoreboard-card {
+  background: #121822;
+  border: 1px solid var(--ui-border-strong);
+  border-left: 4px solid var(--ui-primary);
+  border-radius: 4px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+}
+
+.md-tag,
+.phase-pill,
+.budget-pill {
+  border-radius: 3px;
+  border: 1px solid var(--ui-border-strong);
+  background: #0a0f16;
+  font-family: var(--ui-font-mono);
+}
+
+.clock-progress-track {
+  border-radius: 2px;
+  background: #070a0f;
+}
+
+.clock-progress-fill {
+  border-radius: 1px;
+  background: linear-gradient(90deg, #10b981, #f59e0b);
+}
+
+.bottom-nav {
+  background: #0d131c;
+  border-top: 2px solid var(--ui-border-strong);
+}
+
+.bottom-nav-btn.active {
+  color: var(--ui-primary);
+  box-shadow: inset 0 2px 0 var(--ui-primary);
+}
+
+.pitch-frame {
+  border-radius: 4px;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
